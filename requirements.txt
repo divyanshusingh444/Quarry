@@ -1,0 +1,30 @@
+# LLM orchestration —
+langchain~=0.3.27
+langchain-core~=0.3.72
+langchain-community~=0.3.27
+langchain-text-splitters~=0.3.9
+langgraph~=0.5.4
+langchain-groq>=0.3,<1.0
+
+# Retrieval
+faiss-cpu
+sentence-transformers      # missing from the original's requirements (README installed it separately)
+pypdf                      # missing from the original; PyPDFLoader needs it
+tavily-python
+
+# Config / validation
+pydantic~=2.11.7
+python-dotenv~=1.1.1
+PyYAML~=6.0.2
+
+# API + DB + UI
+fastapi
+uvicorn
+python-multipart           # FastAPI needs it for file uploads
+motor
+pymongo
+streamlit
+requests
+
+# Dev
+pytest
